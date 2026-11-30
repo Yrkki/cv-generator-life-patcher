@@ -150,6 +150,20 @@ for i in "${!ngApps[@]}"; do
     # npm install --save heroku@~7.3.0
     # echo
 
+    echo Pinning plotly.js...
+    npm install --save plotly.js@^3 --force
+    echo
+
+    echo
+done
+ngApps=(cv-generator-fe)
+for i in "${!ngApps[@]}"; do
+    cd $cvgRoot/${ngApps[$i]}
+
+    echo $'\033[1;30m'
+    pwd
+    echo -ne $'\033[0m'
+
     echo Pinning bootstrap...
     npm install --save bootstrap@^4.6 --force
     echo
@@ -168,15 +182,15 @@ for i in "${!ngApps[@]}"; do
     cd $cvgRoot/${ngApps[$i]}
 
     echo Pinning typescript...
-    npm install --save-dev typescript@^5 --force
+    npm install --save-dev typescript@^6 --force
     echo
 
-    # echo Pinning jasmine...
-    # npm install --save-dev jasmine-core@^5
+    # echo Pinning eslint...
+    # npm install --save-dev eslint@^9
     # echo
 
-    echo Pinning eslint...
-    npm install --save-dev eslint@^9
+    echo Pinning vitest...
+    npm install --save-dev vitest@4 @vitest/browser-playwright@4 @vitest/coverage-istanbul@4 --force
     echo
 
     echo
