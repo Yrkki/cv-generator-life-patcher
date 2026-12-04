@@ -189,9 +189,9 @@ for i in "${!ngApps[@]}"; do
     # npm install --save-dev eslint@^9
     # echo
 
-    echo Pinning vitest...
-    npm install --save-dev vitest@4 @vitest/browser-playwright@4 @vitest/coverage-istanbul@4 --force
-    echo
+    # echo Pinning vitest...
+    # npm install --save-dev vitest@4 @vitest/browser-playwright@4 @vitest/coverage-istanbul@4 --force
+    # echo
 
     echo
 done
