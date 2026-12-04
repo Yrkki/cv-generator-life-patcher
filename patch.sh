@@ -150,9 +150,9 @@ for i in "${!ngApps[@]}"; do
     # npm install --save heroku@~7.3.0
     # echo
 
-    echo Pinning plotly.js...
-    npm install --save plotly.js@^3 --force
-    echo
+    # echo Pinning plotly.js...
+    # npm install --save plotly.js@^3 --force
+    # echo
 
     echo
 done
@@ -164,13 +164,13 @@ for i in "${!ngApps[@]}"; do
     pwd
     echo -ne $'\033[0m'
 
-    echo Pinning bootstrap...
-    npm install --save bootstrap@^4.6 --force
-    echo
+    # echo Pinning bootstrap...
+    # npm install --save bootstrap@^4.6 --force
+    # echo
 
-    echo Pinning jQuery...
-    npm install --save jquery@^3 --force
-    echo
+    # echo Pinning jQuery...
+    # npm install --save jquery@^3 --force
+    # echo
 
     echo
 done
